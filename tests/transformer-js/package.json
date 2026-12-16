@@ -17,6 +17,6 @@
     "tokenizers": "^0.13.3"
   },
   "devDependencies": {
-    "vite": "^7.1.4"
+    "vite": "^7.3.7"
   }
 }
